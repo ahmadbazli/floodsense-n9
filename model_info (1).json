@@ -1,0 +1,96 @@
+{
+  "model": "Random Forest",
+  "features": [
+    "rain_1d",
+    "rain_3d",
+    "rain_7d",
+    "rain_14d",
+    "rain_30d",
+    "rain_max_7d",
+    "rain_hours_3d",
+    "temp_mean",
+    "month_sin",
+    "month_cos",
+    "ne_monsoon",
+    "inter_monsoon",
+    "flow_today",
+    "flow_change_3d",
+    "flow_ratio"
+  ],
+  "horizon_days": 3,
+  "thresholds": {
+    "Jelebu": {
+      "high": 2.81,
+      "severe": 4.279200000000001,
+      "median": 1.0
+    },
+    "Jempol": {
+      "high": 4.7,
+      "severe": 8.29,
+      "median": 1.06
+    },
+    "Kuala Pilah": {
+      "high": 41.36,
+      "severe": 59.81,
+      "median": 14.38
+    },
+    "Port Dickson": {
+      "high": 1.88,
+      "severe": 2.778800000000001,
+      "median": 0.78
+    },
+    "Rembau": {
+      "high": 7.41,
+      "severe": 11.47,
+      "median": 2.42
+    },
+    "Seremban": {
+      "high": 17.49,
+      "severe": 25.3576,
+      "median": 5.9
+    },
+    "Tampin": {
+      "high": 3.69,
+      "severe": 6.028800000000001,
+      "median": 1.04
+    }
+  },
+  "districts": {
+    "Seremban": [
+      2.7258,
+      101.9424
+    ],
+    "Port Dickson": [
+      2.5225,
+      101.7963
+    ],
+    "Rembau": [
+      2.5897,
+      102.0919
+    ],
+    "Tampin": [
+      2.4701,
+      102.2302
+    ],
+    "Kuala Pilah": [
+      2.7389,
+      102.2487
+    ],
+    "Jempol": [
+      2.8085,
+      102.405
+    ],
+    "Jelebu": [
+      2.9406,
+      102.071
+    ]
+  },
+  "metrics_test": {
+    "Accuracy": 0.9356320535359837,
+    "Precision": 0.7378716744913928,
+    "Recall": 0.5410212277682157,
+    "F1": 0.6242965905329361,
+    "ROC-AUC": 0.9274477393526276
+  },
+  "trained_until": "2026-11-23"
+}

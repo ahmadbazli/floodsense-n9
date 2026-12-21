@@ -1,7 +1,13 @@
 [theme]
 base = "light"
 primaryColor = "#1F6FA8"
-backgroundColor = "#F4F6F2"
-secondaryBackgroundColor = "#E4ECF1"
-textColor = "#1B2A38"
-font = "sans serif"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EAF1F6"
+textColor = "#13202C"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Montserrat:https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#0F2537"
+secondaryBackgroundColor = "#1B3C57"
+textColor = "#FFFFFF"
